@@ -128,6 +128,10 @@ The slicer can also be cleared to restore the overall dashboard view.
 
 Microsoft Power BI Desktop is required to open and interact with the ".pbix" project file.
 
+📌 Dataset Limitations
+This project uses a small synthetic dataset containing only 10 sales records and three products.
+The dataset contains only one product category (Electronics), so category-level comparisons are limited.
+The project is intended to demonstrate Power BI dashboard development, data visualisation and interactive reporting rather than represent actual business performance.
 
 📌 Conclusion
 
